@@ -1,0 +1,161 @@
+/* Global Styles */
+body {
+    background-color: #F8C8DC; /* Light Pink background */
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: #C85A8A; /* Darker Pink text color */
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Header Styles */
+header {
+    background-color: #F8C8DC; /* Match body background */
+    padding: 15px 20px;
+    border-bottom: 1px solid #AD2B5E; /* Darker pink border */
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+header h1 {
+    color: #AD2B5E; /* Even darker pink for headings */
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+/* Navigation Links (Ribbon Style) */
+nav {
+    display: flex; /* Use flexbox for nav links */
+    justify-content: center; /* Center links horizontally */
+    flex-wrap: wrap; /* Allow links to wrap to the next line if needed */
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block; /* Allows padding and margins */
+    padding: 8px 15px; /* Creates space around text */
+    margin: 5px; /* Separates links */
+    background-color: #F08080; /* A medium pink for the ribbon background */
+    color: white; /* White text on the ribbon */
+    border-radius: 5px; /* Slightly rounded corners for a softer ribbon look */
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2); /* Subtle shadow for depth */
+    position: relative; /* Needed for pseudo-elements for ribbon ends */
+    transition: all 0.3s ease; /* Smooth transition for hover effects */
+}
+
+nav a:hover {
+    background-color: #FF69B4; /* Hot pink on hover */
+    color: white;
+    transform: translateY(-2px); /* Slight lift effect on hover */
+    box-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3); /* Enhanced shadow on hover */
+}
+
+/* Optional: Adding decorative ribbon ends using pseudo-elements */
+nav a::before,
+nav a::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 0;
+    height: 0;
+    border-style: solid;
+    transform: translateY(-50%);
+}
+
+nav a::before {
+    left: -10px;
+    border-width: 10px 10px 10px 0;
+    border-color: transparent #F08080 transparent transparent; /* Matches ribbon color */
+}
+
+nav a::after {
+    right: -10px;
+    border-width: 10px 0 10px 10px;
+    border-color: transparent transparent transparent #F08080; /* Matches ribbon color */
+}
+
+nav a:hover::before {
+    border-color: transparent #FF69B4 transparent transparent;
+}
+
+nav a:hover::after {
+    border-color: transparent transparent transparent #FF69B4;
+}
+
+/* Main content styling */
+main {
+    max-width: 960px; /* Limit content width for readability */
+    margin: 0 auto; /* Center the content */
+    padding: 20px 0;
+}
+
+/* Section Styles */
+section {
+    margin-bottom: 40px;
+    padding: 25px;
+    border: 1px solid #FFC0CB; /* Light pink border for sections */
+    border-radius: 8px;
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08); /* Soft shadow for depth */
+}
+
+section h2, section h3 {
+    color: #AD2B5E; /* Even darker pink for headings */
+    margin-top: 0;
+    border-bottom: 2px solid #FFC0CB; /* Light pink underline for section headings */
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* Image Styles */
+img {
+    max-width: 50%; /* Make images responsive */
+    height: auto;
+    display: block; /* Remove extra space below images */
+    margin: 0px auto; /* Center images and add vertical space */
+    border: 5px solid #FFC0CB; /* Light pink border around images */
+    border-radius: 0px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: #FFF0F5; /* A very light, almost white, pink for table background */
+}
+th, td {
+    border: 1px solid #AD2B5E; /* Darker pink border for table cells */
+    padding: 12px;
+    text-align: left;
+}
+th {
+    background-color: #F8C8DC; /* Light pink for table headers */
+    color: #AD2B5E; /* Darker pink text for table headers */
+    font-weight: bold;
+}
+
+/* Link Styles (general, for text links like W3Schools) */
+a {
+    color: #AD2B5E; /* Darker pink for text links */
+    text-decoration: underline;
+}
+
+a:hover {
+    color: #FF69B4; /* Hot pink on hover */
+    text-decoration: none;
+}
+
+/* Footer Styles */
+footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px;
+    background-color: #F8C8DC; /* Light pink background */
+    border-top: 1px solid #AD2B5E; /* Darker pink border */
+    color: #C85A8A; /* Darker pink text color */
+    font-size: 0.9em;
+}
